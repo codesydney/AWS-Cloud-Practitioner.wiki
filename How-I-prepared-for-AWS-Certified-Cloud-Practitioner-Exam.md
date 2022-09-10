@@ -28,8 +28,8 @@ Hi there, I am Engramar Bollas from Code.Sydney. I just thought of my sharing jo
 
 ## Scheduling the exam
 * You can schedule your exam using this link -> https://aws.amazon.com/certification/certification-prep/testing/
-* I actually postponed my exam due to Covid infection but it is best not to postpone it whenever possible. I believe after the courses above, give your self couple of weeks to review then go for it. =)
-* I chose Pearson Vue in the city. You can see my rescheduled appointment below. 
+* I actually postponed my exam due to Covid infection but it is best not to postpone it whenever possible. I believe after the courses above, give yourself couple of weeks to review then go for it. =)
+* I chose Pearson VUE in the city. You can see my rescheduled appointment below. 
 ![image](https://user-images.githubusercontent.com/7553347/189478830-f5eeece6-b483-4f47-a490-453109ed6d80.png)
 
 ## Examination Day
