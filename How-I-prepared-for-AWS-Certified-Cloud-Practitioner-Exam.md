@@ -45,7 +45,7 @@ Hi there, I am Engramar Bollas from Code.Sydney. I just thought of my sharing jo
 ![image](https://user-images.githubusercontent.com/7553347/189479345-eca66749-9675-4ac3-8c31-328e1426d6a3.png)
 * That same night, I got the link to a badge. 
 ![image](https://user-images.githubusercontent.com/7553347/189479333-0551f212-9588-439b-b5eb-d1fd02604bc0.png)
-* The next morning, I received the email. It appears my earlier suspicion is correct with respect to my expected score. =) You will notice as well that they use scaled scoring. You can read more about it here -> https://aws.amazon.com/blogs/training-and-certification/demystifying-your-aws-certification-exam-score/   
+* The next morning, I received the email. It appears my earlier suspicion is correct with respect to my expected score. =) You will notice as well that they use scaled scoring. You can read more about scaled scoring here -> https://aws.amazon.com/blogs/training-and-certification/demystifying-your-aws-certification-exam-score/   
 ![image](https://user-images.githubusercontent.com/7553347/189479402-0bed7368-4818-4736-b50a-7928b6f5fee8.png)
 * Looking at the questions, in my case, they are mostly scenario-based (e.g. A company is planning to move their local data centre to the cloud... and so on). There are very few non-scenario based questions like straightforward terminology questions. I believe the below have a number of occurrences in my question set. 
 -AWS Well-Architected Framework: https://aws.amazon.com/architecture/well-architected/
