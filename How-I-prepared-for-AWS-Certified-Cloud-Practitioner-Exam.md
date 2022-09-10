@@ -37,7 +37,7 @@ Hi there, I am Engramar Bollas from Code.Sydney. I just thought of my sharing jo
 ![image](https://user-images.githubusercontent.com/7553347/189478962-5fa18738-70f7-4f18-b79f-53a4334e1247.png)
 * After lunch, I proceeded to the testing venue near Town Hall. See photo of the testing centre entrance. Once you entered their premises, you will not be allowed to study anymore. I went inside half past 2.  
 ![image](https://user-images.githubusercontent.com/7553347/189479016-68f45c0e-873b-40f3-b3e8-728d0df663de.png)
-* All your belongings will be put in a locker by the test admin and you will be given the key to the locker. They will then accompany you the testing room then you start the test. There are around four terminals in one room and I remember there was another guy how was taking the exam in another terminal. They cater for all types of exams not just AWS. 
+* All your belongings will be put in a locker by the test admin and you will be given the key to the locker. They will then accompany you to the testing room to start the test. There are around four terminals in one room and I remember there was another guy how was taking the exam in another terminal. They cater for all types of exams not just AWS. 
 * I was given 100 mins to finish the exam where 10 minutes are allotted for survey. 
 * I finished the 65 questions within 30 mins so I was left with 1 hour still. I used that hour to review all questions from the very beginning. While revisiting each question, I tried to flag those unsure ones, they supplied pen and paper (i.e. laminated plastic sheet). I ended up having around 15 doubtful answers which can give me around 77% mark. The passing is 70%.
 * I just saw a "PASS" mark on the screen after finishing the exam. =) 
