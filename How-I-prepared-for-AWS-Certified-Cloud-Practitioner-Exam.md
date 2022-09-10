@@ -5,7 +5,7 @@ Hi there, I am Engramar Bollas from Code.Sydney. I just thought of sharing journ
 
 1. **Coursera Course**: https://www.coursera.org/learn/aws-cloud-practitioner-essentials
 2. **Udemy Practice Exam Course**: https://www.udemy.com/course/aws-certified-cloud-practitioner-practice-exams-amazon/
-3. **AWS Exam Guide**: https://aws.amazon.com/certification/certified-cloud-practitioner/ (Particularly the exam guide -> https://d1.awsstatic.com/training-and-certification/docs-cloud-practitioner/AWS-Certified-Cloud-Practitioner_Exam-Guide.pdf)
+3. **AWS Certified Cloud Practitioner Exam Guide**: https://aws.amazon.com/certification/certified-cloud-practitioner/ (Particularly the exam guide -> https://d1.awsstatic.com/training-and-certification/docs-cloud-practitioner/AWS-Certified-Cloud-Practitioner_Exam-Guide.pdf)
 
 ## About the Coursera Course
 * Link to the course: https://www.coursera.org/learn/aws-cloud-practitioner-essentials
@@ -17,9 +17,15 @@ Hi there, I am Engramar Bollas from Code.Sydney. I just thought of sharing journ
 ## About the Udemy Practice Exam Course
 * Link to the Course: https://www.figma.com/file/vcg3zC9eUHstvyf2Bun5qv/AWS-CCP?node-id=0%3A1
 * The course costs A$26.99.
-* I believe this is a huge factor for me in passing the exam. =) Try to understand all the questions. There is further explanation for every question.
+* I did this after the Coursera course. I believe this is a huge factor for me in passing the exam. =) Try to understand all the questions. There is further explanation for every question.
 * The recommendation from the author is make sure you get at least 85% in all the practice exams get some level of confidence. You can see my progress below. 
 ![image](https://user-images.githubusercontent.com/7553347/189478640-cf70edef-fa48-41cc-beef-c430add19404.png)
+
+## About AWS Certified Cloud Practitioner Exam Guide*
+* Link: https://aws.amazon.com/certification/certified-cloud-practitioner/
+* Just quickly go through the page and do a small practice exam in there. 
+* What I find useful is the guide -> https://d1.awsstatic.com/training-and-certification/docs-cloud-practitioner/AWS-Certified-Cloud-Practitioner_Exam-Guide.pdf. I made sure that I understand every topic/concept/product mentioned in there (even at a very high level). 
+
 
 
 
