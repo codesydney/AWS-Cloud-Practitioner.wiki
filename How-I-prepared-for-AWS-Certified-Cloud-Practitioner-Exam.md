@@ -3,9 +3,11 @@ Hi there, I am Engramar Bollas from Code.Sydney. I just thought of sharing journ
 
 # Materials used
 
-1. https://www.coursera.org/learn/aws-cloud-practitioner-essentials
-2. https://www.udemy.com/course/aws-certified-cloud-practitioner-practice-exams-amazon/
-3. https://aws.amazon.com/certification/certified-cloud-practitioner/ (Particularly the exam guide -> https://d1.awsstatic.com/training-and-certification/docs-cloud-practitioner/AWS-Certified-Cloud-Practitioner_Exam-Guide.pdf)
+1. **Coursera Course**: https://www.coursera.org/learn/aws-cloud-practitioner-essentials
+2. **Udemy Practice Exam**: https://www.udemy.com/course/aws-certified-cloud-practitioner-practice-exams-amazon/
+3. **AWS Exam Guide**: https://aws.amazon.com/certification/certified-cloud-practitioner/ (Particularly the exam guide -> https://d1.awsstatic.com/training-and-certification/docs-cloud-practitioner/AWS-Certified-Cloud-Practitioner_Exam-Guide.pdf)
+
+
 
 
 
