@@ -15,7 +15,7 @@ Hi there, I am Engramar Bollas from Code.Sydney. I just thought of my sharing jo
 * I also created some flash cards but ended up not using them -> https://www.cram.com/flashcards/codesydney-aws-ccp-study-group-12800598
 
 ## About the Udemy Practice Exam Course
-* Link to the Course: https://www.figma.com/file/vcg3zC9eUHstvyf2Bun5qv/AWS-CCP?node-id=0%3A1
+* Link to the Course: https://www.udemy.com/course/aws-certified-cloud-practitioner-practice-exams-amazon/
 * The course costs A$26.99.
 * I did this after the Coursera course. I believe this is a huge factor for me in passing the exam. =) Try to understand all the questions. There is further explanation for every question.
 * The recommendation from the author is make sure you must get at least 85% in all the practice exams get some level of confidence. You can see my progress below. 
