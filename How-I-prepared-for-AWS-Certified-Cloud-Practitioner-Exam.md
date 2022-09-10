@@ -18,7 +18,7 @@ Hi there, I am Engramar Bollas from Code.Sydney. I just thought of my sharing jo
 * Link to the Course: https://www.figma.com/file/vcg3zC9eUHstvyf2Bun5qv/AWS-CCP?node-id=0%3A1
 * The course costs A$26.99.
 * I did this after the Coursera course. I believe this is a huge factor for me in passing the exam. =) Try to understand all the questions. There is further explanation for every question.
-* The recommendation from the author is make sure you get at least 85% in all the practice exams get some level of confidence. You can see my progress below. 
+* The recommendation from the author is make sure you must get at least 85% in all the practice exams get some level of confidence. You can see my progress below. 
 ![image](https://user-images.githubusercontent.com/7553347/189478640-cf70edef-fa48-41cc-beef-c430add19404.png)
 
 ## About AWS Certified Cloud Practitioner Exam Guide
