@@ -9,7 +9,7 @@ Hi there, I am Engramar Bollas from Code.Sydney. I just thought of my sharing jo
 
 ## About the Coursera Course
 * Link to the course: https://www.coursera.org/learn/aws-cloud-practitioner-essentials
-* I enjoyed this course. Perfect for beginners and explanations are fun to watch. The cafe analogy is spot on. As I only go through the course around half an hour a day on and off, it took me almost couple of months to finish it. 
+* I enjoyed this course. Perfect for beginners and explanations are fun to watch. The cafe analogy is spot on. As I only went through the course around half an hour a day, on and off, it took me almost couple of months to finish it. 
 * The course is free. However, you have an option to pay A$66 to get a certificate. I decided to pay so in case I will not pass the exam, I have the certificate from Coursera. =) 
 * I created some notes about the course and you can find them here -> https://www.figma.com/file/vcg3zC9eUHstvyf2Bun5qv/AWS-CCP?node-id=0%3A1
 * I also created some flash cards but ended up not using them -> https://www.cram.com/flashcards/codesydney-aws-ccp-study-group-12800598
