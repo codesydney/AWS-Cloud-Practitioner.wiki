@@ -48,9 +48,9 @@ Hi there, I am Engramar Bollas from Code.Sydney. I just thought of my sharing jo
 * The next morning, I received the email. It appears my earlier suspicion is correct with respect to my expected score. =) You will notice as well that they use scaled scoring. You can read more about scaled scoring here -> https://aws.amazon.com/blogs/training-and-certification/demystifying-your-aws-certification-exam-score/   
 ![image](https://user-images.githubusercontent.com/7553347/189479402-0bed7368-4818-4736-b50a-7928b6f5fee8.png)
 * Looking at the questions, in my case, they are mostly scenario-based (e.g. A company is planning to move their local data centre to the cloud... and so on). There are very few non-scenario based questions like straightforward terminology questions. I believe the below have a number of occurrences in my question set. 
--AWS Well-Architected Framework: https://aws.amazon.com/architecture/well-architected/
--Shared Responsibility Model: https://aws.amazon.com/compliance/shared-responsibility-model/
--Six advantages of cloud computing: https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html
+<br/>-AWS Well-Architected Framework: https://aws.amazon.com/architecture/well-architected/
+<br/>-Shared Responsibility Model: https://aws.amazon.com/compliance/shared-responsibility-model/
+<br/>-Six advantages of cloud computing: https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html
 
 Hope the above helps. Good luck and all the best in passing AWS Certified Cloud Practitioner Exam!
 
