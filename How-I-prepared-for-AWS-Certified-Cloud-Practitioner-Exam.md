@@ -23,7 +23,7 @@ Hi there, I am Engramar Bollas from Code.Sydney. I just thought of my sharing jo
 
 ## About AWS Certified Cloud Practitioner Exam Guide
 * Link: https://aws.amazon.com/certification/certified-cloud-practitioner/
-* Just quickly go through the page and do a small practice exam in there. 
+* Just quickly go through the page and do the small practice exam in there. 
 * What I find useful is the guide -> https://d1.awsstatic.com/training-and-certification/docs-cloud-practitioner/AWS-Certified-Cloud-Practitioner_Exam-Guide.pdf. I made sure that I understand every topic/concept/product mentioned in there (even at a very high level). 
 
 ## Scheduling the exam
