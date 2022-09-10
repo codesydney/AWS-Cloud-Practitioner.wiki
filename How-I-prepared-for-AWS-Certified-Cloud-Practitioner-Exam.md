@@ -52,7 +52,7 @@ Hi there, I am Engramar Bollas from Code.Sydney. I just thought of my sharing jo
 <br/>-Shared Responsibility Model: https://aws.amazon.com/compliance/shared-responsibility-model/
 <br/>-Six advantages of cloud computing: https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html
 
-Hope the above helps. Good luck and all the best in passing AWS Certified Cloud Practitioner Exam!
+Hope the above helps. Good luck and all the best in passing the AWS Certified Cloud Practitioner Exam!
 
 
   
