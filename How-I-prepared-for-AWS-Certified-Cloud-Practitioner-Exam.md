@@ -27,6 +27,7 @@ Hi there, I am Engramar Bollas from Code.Sydney. I just thought of sharing my jo
 * What I find useful is the guide -> https://d1.awsstatic.com/training-and-certification/docs-cloud-practitioner/AWS-Certified-Cloud-Practitioner_Exam-Guide.pdf. I made sure that I understand every topic/concept/product mentioned in there (even at a very high level). 
 
 ## Scheduling the exam
+* I paid A$130 for the exam. 
 * You can schedule your exam using this link -> https://aws.amazon.com/certification/certification-prep/testing/
 * I actually postponed my exam due to Covid infection but it is best not to postpone it whenever possible. I believe after the courses above, give yourself couple of weeks to review then go for it. =)
 * I chose Pearson VUE in the city but I believe you have an option to take the exam remotely from home. You can see my rescheduled appointment below. 
