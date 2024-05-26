@@ -18,7 +18,7 @@ Hi there, I am Engramar Bollas from Code.Sydney. I just thought of sharing my jo
 * Link to the Course: https://www.udemy.com/course/aws-certified-cloud-practitioner-practice-exams-amazon/
 * The course costs A$26.99.
 * I did this after the Coursera course. I believe this is a huge factor for me in passing the exam. =) Try to understand all the questions. There is further explanation for every question.
-* The recommendation from the author is make sure you must get at least 85% in all the practice exams get some level of confidence. You can see my progress below. 
+* The recommendation from the author is make sure you must get at least 85% in all the practice exams to get some level of confidence. You can see my progress below. 
 ![image](https://user-images.githubusercontent.com/7553347/189478640-cf70edef-fa48-41cc-beef-c430add19404.png)
 
 ## About AWS Certified Cloud Practitioner Exam Guide
